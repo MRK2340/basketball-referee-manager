@@ -69,7 +69,7 @@
     "globals": "^15.14.0",
     "postcss": "^8.5.9",
     "tailwindcss": "^4.2.2",
-    "terser": "^5.39.0",
+    "terser": "^5.51.3",
     "typescript": "^6.0.2",
     "typescript-eslint": "8.62.1",
     "vite": "^8.0.16",
